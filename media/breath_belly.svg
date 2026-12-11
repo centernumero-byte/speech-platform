@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 440" width="640" height="440"><defs><marker id="ab" viewBox="0 0 10 10" refX="6" refY="5" markerWidth="5" markerHeight="5" orient="auto"><path d="M0 0 L10 5 L0 10Z" fill="#2b4c8c"/></marker><marker id="ao" viewBox="0 0 10 10" refX="6" refY="5" markerWidth="5" markerHeight="5" orient="auto"><path d="M0 0 L10 5 L0 10Z" fill="#e08a3c"/></marker></defs><rect width="640" height="440" fill="#fffdf8"/>
+<path d="M284 62 l14 14 l-12 4" fill="#f2dccb" stroke="#9a7a66" stroke-width="3" stroke-linejoin="round"/>
+<circle cx="250" cy="70" r="40" fill="#f2dccb" stroke="#9a7a66" stroke-width="3"/>
+<path d="M232 106 L232 126 Q200 135 196 170 L190 330 Q192 380 230 392 L290 392 Q300 360 296 330 L292 250 Q296 200 284 160 Q276 132 268 126 L268 106Z" fill="#f2dccb" stroke="#9a7a66" stroke-width="3"/>
+<path d="M290 240 Q340 280 296 340" fill="#f2dccb" stroke="#9a7a66" stroke-width="3"><animate attributeName="d" values="M290 240 Q300 290 296 340;M290 240 Q350 290 296 340;M290 240 Q300 290 296 340" keyTimes="0.0000;0.4000;1.0000" dur="10s" repeatCount="indefinite" calcMode="spline" keySplines="0.4 0 0.6 1;0.4 0 0.6 1"/></path>
+<g><animateTransform attributeName="transform" type="translate" values="0 0;26 0;0 0" keyTimes="0.0000;0.4000;1.0000" dur="10s" repeatCount="indefinite" calcMode="spline" keySplines="0.4 0 0.6 1;0.4 0 0.6 1"/><path d="M300 270 q18 4 22 22 q-2 14 -18 16 l-14 -2Z" fill="#e9c6b0" stroke="#9a7a66" stroke-width="2.5"/></g>
+<line x1="170" y1="140" x2="330" y2="140" stroke="#2b4c8c" stroke-width="2" stroke-dasharray="6 6" opacity="0.6"/>
+<path d="M330 60 L276 74" stroke="#2b4c8c" stroke-width="5" stroke-linecap="round" marker-end="url(#ab)"><animate attributeName="opacity" values="1;1;0;0;1" keyTimes="0.0000;0.3800;0.4000;0.9900;1.0000" dur="10s" repeatCount="indefinite" /></path>
+<path d="M276 84 L330 98" stroke="#e08a3c" stroke-width="5" stroke-linecap="round" marker-end="url(#ao)" opacity="0"><animate attributeName="opacity" values="0;0;1;1;0" keyTimes="0.0000;0.4000;0.4200;0.9800;1.0000" dur="10s" repeatCount="indefinite" /></path>
+<rect x="400" y="120" width="80.0" height="26" rx="6" fill="#2b4c8c" opacity="0.25"/>
+<rect x="480.0" y="120" width="120.0" height="26" rx="6" fill="#e08a3c" opacity="0.25"/>
+<line x1="400" y1="150" x2="400" y2="158" stroke="#222326" stroke-width="1.5"/>
+<line x1="420" y1="150" x2="420" y2="154" stroke="#222326" stroke-width="1.5"/>
+<line x1="440" y1="150" x2="440" y2="154" stroke="#222326" stroke-width="1.5"/>
+<line x1="460" y1="150" x2="460" y2="154" stroke="#222326" stroke-width="1.5"/>
+<line x1="480" y1="150" x2="480" y2="158" stroke="#222326" stroke-width="1.5"/>
+<line x1="500" y1="150" x2="500" y2="154" stroke="#222326" stroke-width="1.5"/>
+<line x1="520" y1="150" x2="520" y2="154" stroke="#222326" stroke-width="1.5"/>
+<line x1="540" y1="150" x2="540" y2="154" stroke="#222326" stroke-width="1.5"/>
+<line x1="560" y1="150" x2="560" y2="154" stroke="#222326" stroke-width="1.5"/>
+<line x1="580" y1="150" x2="580" y2="154" stroke="#222326" stroke-width="1.5"/>
+<line x1="600" y1="150" x2="600" y2="158" stroke="#222326" stroke-width="1.5"/>
+<rect x="397" y="114" width="6" height="38" rx="3" fill="#222326"><animate attributeName="x" values="397;597" keyTimes="0.0000;1.0000" dur="10s" repeatCount="indefinite" /></rect>
+<g opacity="0"><circle cx="440" cy="90" r="17" fill="#f07a6a"/><text x="440" y="97" text-anchor="middle" font-family="Arial, sans-serif" font-size="17" font-weight="bold" fill="#fff">1</text><animate attributeName="opacity" values="0;0;1;1;0" keyTimes="0.0000;0.0005;0.0300;0.9500;1.0000" dur="10s" repeatCount="indefinite"/></g>
+<g opacity="0"><circle cx="540" cy="90" r="17" fill="#f07a6a"/><text x="540" y="97" text-anchor="middle" font-family="Arial, sans-serif" font-size="17" font-weight="bold" fill="#fff">2</text><animate attributeName="opacity" values="0;0;1;1;0" keyTimes="0.0000;0.0005;0.0300;0.9500;1.0000" dur="10s" repeatCount="indefinite"/></g>
+<circle cx="500" cy="300" r="40" fill="#2b4c8c" opacity="0.18"><animate attributeName="r" values="40;90;40" keyTimes="0.0000;0.4000;1.0000" dur="10s" repeatCount="indefinite" calcMode="spline" keySplines="0.4 0 0.6 1;0.4 0 0.6 1"/></circle>
+<circle cx="500" cy="300" r="40" fill="none" stroke="#2b4c8c" stroke-width="3"><animate attributeName="r" values="40;90;40" keyTimes="0.0000;0.4000;1.0000" dur="10s" repeatCount="indefinite" calcMode="spline" keySplines="0.4 0 0.6 1;0.4 0 0.6 1"/></circle>
+</svg>

@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 300" width="720" height="300"><defs></defs><rect width="720" height="300" fill="#fffdf8"/>
+<rect x="60" y="150" width="100" height="56" rx="8" fill="#2b4c8c" opacity="0.15"/>
+<rect x="60" y="150" width="0" height="56" rx="8" fill="#2b4c8c"><animate attributeName="width" values="0;0;100;100;0" keyTimes="0.0000;0.0214;0.1286;0.9500;1.0000" dur="14s" repeatCount="indefinite" /></rect>
+<g opacity="0"><circle cx="110" cy="110" r="17" fill="#f07a6a"/><text x="110" y="117" text-anchor="middle" font-family="Arial, sans-serif" font-size="17" font-weight="bold" fill="#fff">1</text><animate attributeName="opacity" values="0;0;1;1;0" keyTimes="0.0000;0.0214;0.0429;0.9500;1.0000" dur="14s" repeatCount="indefinite"/></g>
+<rect x="160" y="150" width="200" height="56" rx="8" fill="#e08a3c" opacity="0.15"/>
+<rect x="160" y="150" width="0" height="56" rx="8" fill="#e08a3c"><animate attributeName="width" values="0;0;200;200;0" keyTimes="0.0000;0.1286;0.3429;0.9500;1.0000" dur="14s" repeatCount="indefinite" /></rect>
+<g opacity="0"><circle cx="260" cy="110" r="17" fill="#f07a6a"/><text x="260" y="117" text-anchor="middle" font-family="Arial, sans-serif" font-size="17" font-weight="bold" fill="#fff">2</text><animate attributeName="opacity" values="0;0;1;1;0" keyTimes="0.0000;0.1286;0.1500;0.9500;1.0000" dur="14s" repeatCount="indefinite"/></g>
+<rect x="360" y="150" width="200" height="56" rx="8" fill="#3f9a5b" opacity="0.15"/>
+<rect x="360" y="150" width="0" height="56" rx="8" fill="#3f9a5b"><animate attributeName="width" values="0;0;200;200;0" keyTimes="0.0000;0.3429;0.5571;0.9500;1.0000" dur="14s" repeatCount="indefinite" /></rect>
+<g opacity="0"><circle cx="460" cy="110" r="17" fill="#f07a6a"/><text x="460" y="117" text-anchor="middle" font-family="Arial, sans-serif" font-size="17" font-weight="bold" fill="#fff">3</text><animate attributeName="opacity" values="0;0;1;1;0" keyTimes="0.0000;0.3429;0.3643;0.9500;1.0000" dur="14s" repeatCount="indefinite"/></g>
+<rect x="560" y="150" width="100" height="56" rx="8" fill="#d0453f" opacity="0.15"/>
+<rect x="560" y="150" width="0" height="56" rx="8" fill="#d0453f"><animate attributeName="width" values="0;0;100;100;0" keyTimes="0.0000;0.5571;0.6643;0.9500;1.0000" dur="14s" repeatCount="indefinite" /></rect>
+<g opacity="0"><circle cx="610" cy="110" r="17" fill="#f07a6a"/><text x="610" y="117" text-anchor="middle" font-family="Arial, sans-serif" font-size="17" font-weight="bold" fill="#fff">4</text><animate attributeName="opacity" values="0;0;1;1;0" keyTimes="0.0000;0.5571;0.5786;0.9500;1.0000" dur="14s" repeatCount="indefinite"/></g>
+<line x1="60" y1="214" x2="60" y2="226" stroke="#222326" stroke-width="2"/>
+<line x1="160" y1="214" x2="160" y2="226" stroke="#222326" stroke-width="2"/>
+<line x1="260" y1="214" x2="260" y2="226" stroke="#222326" stroke-width="2"/>
+<line x1="360" y1="214" x2="360" y2="226" stroke="#222326" stroke-width="2"/>
+<line x1="460" y1="214" x2="460" y2="226" stroke="#222326" stroke-width="2"/>
+<line x1="560" y1="214" x2="560" y2="226" stroke="#222326" stroke-width="2"/>
+<line x1="660" y1="214" x2="660" y2="226" stroke="#222326" stroke-width="2"/>
+<circle cx="360" cy="50" r="26" fill="#fff" stroke="#222326" stroke-width="3"/>
+<line x1="360" y1="50" x2="360" y2="30" stroke="#d0453f" stroke-width="3" stroke-linecap="round"><animateTransform attributeName="transform" type="rotate" values="0 360 50;360 360 50;360 360 50" keyTimes="0.0000;0.6643;1.0000" dur="14s" repeatCount="indefinite" /></line>
+</svg>
